@@ -1,0 +1,18 @@
+import { JSDOM, VirtualConsole } from 'jsdom';
+import fs from 'fs';
+const html = fs.readFileSync('/mnt/user-data/outputs/gdc-oh-prototype/prototype/index.html','utf8').replace(/<link[^>]*fonts[^>]*>/g,'');
+const errs=[]; const vc=new VirtualConsole(); vc.on('jsdomError',e=>errs.push(e.message)); vc.on('error',(...a)=>errs.push(a.join(' ').slice(0,200)));
+const dom=new JSDOM(html,{runScripts:'dangerously',pretendToBeVisual:true,url:'https://example.test/',virtualConsole:vc});
+const d=dom.window.document; const sleep=(m)=>new Promise(r=>setTimeout(r,m));
+const by=(s,t)=>[...d.querySelectorAll(s)].find(e=>e.textContent.trim().startsWith(t));
+await sleep(300); by('button','Open the prototype').click(); await sleep(1200);
+console.log('reset buttons on page:', [...d.querySelectorAll('button')].filter(b=>b.textContent.trim()==='Reset').length);
+console.log('nav L1:', [...d.querySelectorAll('.nav-l1')].map(b=>b.textContent.trim()).join(' | '));
+console.log('nav L2:', [...d.querySelectorAll('.nav-l2')].map(b=>b.textContent.trim()).join(' | '));
+console.log('bottom:', d.querySelector('.profile')?.textContent.replace(/\s+/g,' '), '|', d.querySelector('.version')?.textContent);
+console.log('mandatory chips:', d.querySelectorAll('.chip-mandatory').length, '| optional chips:', d.querySelectorAll('.chip-optional').length, '| dividers:', d.querySelectorAll('.chip-sep').length);
+console.log('chip labels:', [...d.querySelectorAll('.chip')].map(c=>c.textContent.trim()).join(' | '));
+by('.nav-l2','Transaction history').click(); await sleep(300);
+console.log('stub toast:', d.querySelector('.toast')?.textContent.slice(0,90));
+console.log('errors:', errs.length?errs.slice(0,4):'none');
+process.exit(0);

@@ -1,0 +1,38 @@
+{
+ "source": "LCBO Phase 2.0 / Order history / Table (node 676:494296)",
+ "headerHeight": 75,
+ "rowHeight": 67,
+ "rowHeightTall": 74,
+ "shadowBarWidth": 8,
+ "fixedColumnArea": 302,
+ "columnWidths": {
+  "Date & time": 149,
+  "Order id": 153,
+  "Player name": 160,
+  "Gross win": 228,
+  "Wagered": 228,
+  "Original currency": 116,
+  "PID": 77,
+  "Game type": 160,
+  "Round id": 160,
+  "Video id": 160,
+  "Game result": 200,
+  "Device type": 103
+ },
+ "cell": {
+  "padding": "spacing/200 (16)",
+  "gap": "spacing/050 (4)",
+  "primaryStyle": "body/secondary/semibold",
+  "secondaryStyle": "caption/default/regular",
+  "currencySuffix": "caption semibold, text/disabled",
+  "negative": "content/negative"
+ },
+ "observed": [
+  "Zebra rows",
+  "Header shows timezone chip (UTC-4) and sort arrow",
+  "Primary/secondary stacked cells",
+  "Status uses an icon plus label",
+  "Game result is a blue underlined link",
+  "Frozen columns with a shadow bar"
+ ]
+}
