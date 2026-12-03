@@ -1,0 +1,11 @@
+{
+  "name": "gdc-prototypes",
+  "private": true,
+  "description": "Clickable prototypes for GDC back-office modules, built from their PRDs. Shared parts in shared/, one folder per module in prototypes/.",
+  "scripts": {
+    "build:order-history": "cd prototypes/gdc-order-history && node build.mjs",
+    "test:order-history": "cd prototypes/gdc-order-history && node smoke.mjs && node nav.mjs"
+  },
+  "dependencies": { "react": "18.3.1", "react-dom": "18.3.1" },
+  "devDependencies": { "esbuild": "0.21.5", "jsdom": "24" }
+}

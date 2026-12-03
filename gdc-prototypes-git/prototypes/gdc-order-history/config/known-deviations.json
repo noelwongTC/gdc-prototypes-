@@ -1,0 +1,42 @@
+[
+ {
+  "id": "KD-001",
+  "area": "Token",
+  "item": "text/subdued",
+  "detail": "Janus nodes give #3b3d42; the LCBO table header cell gives #505258. The prototype uses the Janus value.",
+  "triage": "Janus request (verify)",
+  "node": "LCBO 676:497454 vs Janus 28722:31701"
+ },
+ {
+  "id": "KD-002",
+  "area": "Assets",
+  "item": "Icons",
+  "detail": "The sandbox cannot download Figma-hosted assets, so icons are redrawn with a generic set, not the Janus icons. Needs an icon export from the team.",
+  "triage": "Prototype fix",
+  "node": "all icons"
+ },
+ {
+  "id": "KD-003",
+  "area": "Janus UAT",
+  "item": "Disabled colour tokens",
+  "detail": "Storybook UAT note: disabled uses the wrong tokens (should be border/secondary, text/disable). Prototype uses Janus tokens as designed.",
+  "triage": "Janus request",
+  "node": "Janus 29209:32718"
+ },
+ {
+  "id": "KD-004",
+  "area": "Janus UAT",
+  "item": "Focus ring",
+  "detail": "Janus spec: outline 3px, offset 4px. Prototype follows the spec, not Storybook.",
+  "triage": "Prototype fix",
+  "node": "Janus 29209:32718"
+ },
+ {
+  "id": "KD-005",
+  "area": "Layout",
+  "item": "GDC-only columns",
+  "detail": "Widths for attributes not in LCBO (Platform Type, Bullet Count, Prey Type, Room Ratio and others) are proposals.",
+  "triage": "Design decision (TRK-027)",
+  "node": "-"
+ }
+]
