@@ -1,0 +1,211 @@
+{
+ "snapshot": {
+  "taken": "2026-11-24",
+  "method": "Read-only reads: get_variable_defs / get_metadata / get_screenshot / get_design_context. No writes, sessions, comments or Code Connect mappings.",
+  "janus": {
+   "file": "CLyKIWNMh7H771no6KliLY",
+   "name": "Project Janus Design System"
+  },
+  "lcbo": {
+   "file": "vtjTj5cb43wS5qGJw3O049",
+   "name": "LCBO Phase 2.0"
+  },
+  "caveat": "Tokens come from get_variable_defs on specific Janus and LCBO nodes. Only values seen on those nodes are included; anything unread is listed under pending."
+ },
+ "janusFile": "CLyKIWNMh7H771no6KliLY",
+ "lcboFile": "vtjTj5cb43wS5qGJw3O049",
+ "components": [
+  {
+   "component": "PageScreen",
+   "lcboNode": "662:333577",
+   "janusNode": null,
+   "janusName": null,
+   "status": "mapped",
+   "usedFor": "Page shell (Screen)",
+   "note": "LCBO page-level component"
+  },
+  {
+   "component": "TableContainer",
+   "lcboNode": "539:625608",
+   "janusNode": null,
+   "janusName": null,
+   "status": "mapped",
+   "usedFor": "Table wrapper with frozen/scrolling areas",
+   "note": "LCBO page-level component"
+  },
+  {
+   "component": "TableHeader",
+   "lcboNode": "542:631040",
+   "janusNode": "28722:31701",
+   "janusName": "Table header cell",
+   "status": "mapped",
+   "usedFor": "Column headers, sort icon, timezone chip",
+   "note": "LCBO node is the documentation frame; real header instance 676:494300 (75px)"
+  },
+  {
+   "component": "TableRow",
+   "lcboNode": "535:381362",
+   "janusNode": "28722:32412",
+   "janusName": "Table list cell",
+   "status": "mapped",
+   "usedFor": "Rows and stacked cells",
+   "note": ""
+  },
+  {
+   "component": "TableControl",
+   "lcboNode": null,
+   "janusNode": "29093:20488",
+   "janusName": "Table control",
+   "status": "mapped",
+   "usedFor": "Result count, Display as, Export, Grand total, exchange icon, skeleton loading",
+   "note": ""
+  },
+  {
+   "component": "FloatingPagination",
+   "lcboNode": "710:135592",
+   "janusNode": "28240:37020",
+   "janusName": "Pagination bar",
+   "status": "mapped",
+   "usedFor": "Floating pill, hides on single page, hides on scroll down",
+   "note": ""
+  },
+  {
+   "component": "Dialog (large)",
+   "lcboNode": "539:629732",
+   "janusNode": null,
+   "janusName": null,
+   "status": "mapped",
+   "usedFor": "Game result, Exchange rate and Grand total pop-ups",
+   "note": ""
+  },
+  {
+   "component": "DateRangeFilter",
+   "lcboNode": "30:124756",
+   "janusNode": null,
+   "janusName": null,
+   "status": "mapped",
+   "usedFor": "Time filter: quick options and custom range with From/To time",
+   "note": ""
+  },
+  {
+   "component": "MultiSelectFilter",
+   "lcboNode": "30:125022",
+   "janusNode": "30818:6108",
+   "janusName": "Dropdown field / chip / menu item",
+   "status": "mapped",
+   "usedFor": "PID, Game Category, Device, Currency, Status, Slot type",
+   "note": ""
+  },
+  {
+   "component": "PidFilter",
+   "lcboNode": "30:125250",
+   "janusNode": null,
+   "janusName": null,
+   "status": "mapped",
+   "usedFor": "PID dropdown with search above 16 options",
+   "note": ""
+  },
+  {
+   "component": "TwoLayerMultiSelect",
+   "lcboNode": "30:124822",
+   "janusNode": null,
+   "janusName": null,
+   "status": "mapped",
+   "usedFor": "Game Type (category then games)",
+   "note": ""
+  },
+  {
+   "component": "TagSearch",
+   "lcboNode": "30:125145",
+   "janusNode": "27881:47981",
+   "janusName": "Input tag",
+   "status": "mapped",
+   "usedFor": "Order ID, Player Name, Round ID, Betting IP, Main Bill No., Scene ID",
+   "note": ""
+  },
+  {
+   "component": "ExchangeRateDialog",
+   "lcboNode": "546:138857",
+   "janusNode": null,
+   "janusName": null,
+   "status": "mapped",
+   "usedFor": "Exchange rate pop-up",
+   "note": ""
+  },
+  {
+   "component": "GrandTotalDialog",
+   "lcboNode": "546:138858",
+   "janusNode": null,
+   "janusName": null,
+   "status": "mapped",
+   "usedFor": "Grand total pop-up",
+   "note": "LCBO header also has MoM % columns; TC confirmed 2026-11-24: not needed. Follow the GDC PRD items only."
+  },
+  {
+   "component": "Button",
+   "lcboNode": null,
+   "janusNode": "27692:41818",
+   "janusName": "Button",
+   "status": "mapped",
+   "usedFor": "Apply, Export, Done",
+   "note": ""
+  },
+  {
+   "component": "Badge / status",
+   "lcboNode": null,
+   "janusNode": "27748:53083",
+   "janusName": "Badge",
+   "status": "mapped",
+   "usedFor": "Order status",
+   "note": ""
+  },
+  {
+   "component": "SkeletonBlock",
+   "lcboNode": null,
+   "janusNode": "29464:18815",
+   "janusName": "Skeleton loading block",
+   "status": "mapped",
+   "usedFor": "Loading state",
+   "note": ""
+  },
+  {
+   "component": "SnackBar",
+   "lcboNode": null,
+   "janusNode": "28269:62384",
+   "janusName": "Snack bar",
+   "status": "mapped",
+   "usedFor": "Export and error toasts",
+   "note": ""
+  },
+  {
+   "component": "SystemMessage",
+   "lcboNode": "30:142504",
+   "janusNode": "27626:42369",
+   "janusName": "System message",
+   "status": "mapped",
+   "usedFor": "Validation and error messages",
+   "note": ""
+  },
+  {
+   "component": "Tooltip",
+   "lcboNode": null,
+   "janusNode": "27875:44019",
+   "janusName": "Tooltip",
+   "status": "mapped",
+   "usedFor": "Info icons",
+   "note": ""
+  },
+  {
+   "component": "NegativeValue",
+   "lcboNode": "710:141933",
+   "janusNode": null,
+   "janusName": null,
+   "status": "mapped",
+   "usedFor": "Negative colour and () / - formats",
+   "note": "Token content/negative #964ac0"
+  }
+ ],
+ "notInGdc": [
+  "Filter/Gross amount (LCBO 4243:721414) is not in the GDC PRD"
+ ]
+}
